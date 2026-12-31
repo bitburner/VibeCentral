@@ -8,6 +8,7 @@ Vibe coding is what happens when someone describes a game and an AI writes the c
 
 | Icon | Meaning |
 |:----:|---------|
+| 🔥 | Hype — blowing up: huge player counts or heavy social-media attention |
 | ⭐ | Featured — start here |
 | 🏆 | Jam winner or award pick |
 | 🆕 | Fresh find |
@@ -31,10 +32,10 @@ Vibe coding is what happens when someone describes a game and an AI writes the c
 
 New to vibe-coded games? These five show the range of what one person and an AI can ship:
 
-- ⭐ [Flight Simulator — Pieter Levels](https://fly.pieter.com) — the multiplayer flight sim that made vibe coding famous
-- 🏆 [WenWare](https://wen-ware.com) — time-travel GeoGuessr, over a million plays
+- 🔥⭐ [Flight Simulator — Pieter Levels](https://fly.pieter.com) — the multiplayer flight sim that made vibe coding famous
+- 🔥🏆 [WenWare](https://wen-ware.com) — time-travel GeoGuessr, over a million plays
 - 🏆 [A Game About Capybaras Delivering Food](https://capybara-vibejam26.leocoout.dev) — cozy capybara delivery, Vibe Jam 2026 winner
-- [World of ClaudeCraft](https://worldofclaudecraft.com/) — a full classic-style MMORPG with raids and PvP, in your browser
+- 🔥 [World of ClaudeCraft](https://worldofclaudecraft.com/) — a full classic-style MMORPG with raids and PvP, in your browser
 - [Three.js Quake](https://mrdoob.github.io/three-quake/) — Quake's shareware episode, ported by the creator of Three.js with Claude
 
 | [![Flight Simulator](https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffly.pieter.com?w=320)](https://fly.pieter.com) | [![WenWare](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwen-ware.com?w=320)](https://wen-ware.com) | [![Capybaras Delivering Food](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcapybara-vibejam26.leocoout.dev?w=320)](https://capybara-vibejam26.leocoout.dev) | [![World of ClaudeCraft](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fworldofclaudecraft.com%2F?w=320)](https://worldofclaudecraft.com/) | [![Three.js Quake](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmrdoob.github.io%2Fthree-quake%2F?w=320)](https://mrdoob.github.io/three-quake/) |
@@ -49,12 +50,12 @@ Click and play — every game here runs in a modern browser.
 
 | | Game | Notes | Tag |
 |:---:|------|-------|-----|
-| [![Flight Simulator — Pieter Levels](https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffly.pieter.com?w=160)](https://fly.pieter.com) | [⭐ Flight Simulator — Pieter Levels](https://fly.pieter.com) | Multiplayer MMO flight sim with dogfighting, built in public — the game that made vibe coding famous. | Start here |
+| [![Flight Simulator — Pieter Levels](https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffly.pieter.com?w=160)](https://fly.pieter.com) | [🔥⭐ Flight Simulator — Pieter Levels](https://fly.pieter.com) | Multiplayer MMO flight sim with dogfighting, built in public — the game that made vibe coding famous. | Start here |
 | [![A Game About Capybaras Delivering Food](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcapybara-vibejam26.leocoout.dev?w=160)](https://capybara-vibejam26.leocoout.dev) | [🏆 A Game About Capybaras Delivering Food](https://capybara-vibejam26.leocoout.dev) | Cozy multiplayer open world where capybaras run the delivery routes. | Vibe Jam 2026 winner |
 | [![The Great Taxi Assignment](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgreat-taxi-assignment.netlify.app?w=160)](https://great-taxi-assignment.netlify.app) | [🏆 The Great Taxi Assignment](https://great-taxi-assignment.netlify.app) | GTA-meets-Crazy-Taxi 3D taxi sim — fares, chaos, and a whole city in your browser. | Vibe Jam 2025 winner |
 | [![Eyrie](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fplayeyrie.com%2F?w=160)](https://playeyrie.com/) | [🏆 Eyrie](https://playeyrie.com/) | Co-op wave roguelike with serious atmosphere — bring a friend and hold the roost. | Vibe Jam 2026 · Most Atmospheric |
 | [![Null Range](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnullrange.com?w=160)](https://nullrange.com) | [🏆 Null Range](https://nullrange.com) | Multiplayer space dogfights with art direction that punches way above jam weight. | Vibe Jam 2026 · Best Art Direction |
-| [![WenWare](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwen-ware.com?w=160)](https://wen-ware.com) | [🏆 WenWare](https://wen-ware.com) | Time-travel GeoGuessr: dropped somewhere in history, guess where — and when. | Vibe Jam 2026 · Most Played (1M+ plays) |
+| [![WenWare](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwen-ware.com?w=160)](https://wen-ware.com) | [🔥🏆 WenWare](https://wen-ware.com) | Time-travel GeoGuessr: dropped somewhere in history, guess where — and when. | Vibe Jam 2026 · Most Played (1M+ plays) |
 | [![Bash Fighter](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fbashfighter.com%2F?w=160)](https://bashfighter.com/) | [Bash Fighter](https://bashfighter.com/) | Smash-style platform fighter for up to 20 players, built end-to-end by an AI agent. |  |
 | [![DOOMscroll](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgisnep.com%2Fdoomscroll%2F?w=160)](https://gisnep.com/doomscroll/) | [DOOMscroll](https://gisnep.com/doomscroll/) | A Doom-style shooter controlled only by scrolling, with real news headlines as the scenery. |  |
 | [![KÖTTBULLAR METAL](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fkottbullar-metal.vercel.app%2F?w=160)](https://kottbullar-metal.vercel.app/) | [🏆 KÖTTBULLAR METAL](https://kottbullar-metal.vercel.app/) | Survive 15 minutes inside a death-metal mosh pit. Yes, it's as fun as it sounds. | Vibe Jam 2026 · Funniest |
@@ -86,7 +87,7 @@ Click and play — every game here runs in a modern browser.
 | [![Kanso](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.kansogame.com%2F?w=160)](https://www.kansogame.com/) | [🏆 Kanso](https://www.kansogame.com/) | Grow and shape living digital bonsai trees in calm, detailed scenes. | Vibe Jam 2026 Most Zen |
 | [![Formula Minus One](https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffm1.moises.cloud%2F?w=160)](https://fm1.moises.cloud/) | [🆕 Formula Minus One](https://fm1.moises.cloud/) | Futuristic anti-gravity racer in the spirit of F-Zero and Wipeout, rendered with WebGPU. | Fresh find |
 | [![Kart Rush](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fstevkazt.github.io%2Fkart-rush%2F?w=160)](https://stevkazt.github.io/kart-rush/) | [🆕 Kart Rush](https://stevkazt.github.io/kart-rush/) | Cartoon kart racing in the browser against five rivals on seven tracks, with drifting, items and a Grand Prix. | Fresh find |
-| [![World of ClaudeCraft](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fworldofclaudecraft.com%2F?w=160)](https://worldofclaudecraft.com/) | [🆕 World of ClaudeCraft](https://worldofclaudecraft.com/) | Open-source classic-style browser MMORPG with nine classes, quests, dungeons, raids and PvP. | Fresh find |
+| [![World of ClaudeCraft](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fworldofclaudecraft.com%2F?w=160)](https://worldofclaudecraft.com/) | [🔥🆕 World of ClaudeCraft](https://worldofclaudecraft.com/) | Open-source classic-style browser MMORPG with nine classes, quests, dungeons, raids and PvP. | Fresh find |
 | [![Harness Hollow](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fharvest-hollow.up.railway.app?w=160)](https://harvest-hollow.up.railway.app) | [🆕 Harness Hollow](https://harvest-hollow.up.railway.app) | Cozy 3D co-op farming game for two players sharing one farm in real time in the browser. | Fresh find |
 | [![HALDANE-4](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhaldane4.denisbondare.com%2F?w=160)](https://haldane4.denisbondare.com/) | [🏆 HALDANE-4](https://haldane4.denisbondare.com/) | Short ASCII horror story about a solo descent beneath the Antarctic ice shelf. | Vibe Jam 2026 Most Original |
 | [![AI2U: Guns & Girlfriends](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhelixngc7293.itch.io%2Fgandg?w=160)](https://helixngc7293.itch.io/gandg) | [AI2U: Guns & Girlfriends](https://helixngc7293.itch.io/gandg) | Red Alert-style browser RTS with base building, nukes and three rival factions. | AI Browser Game Jam 4 Runner-up |
@@ -184,6 +185,9 @@ The tooling behind the games: MCP servers, asset generators, multiplayer backend
 |:---:|------|-------|
 | [![Vibe Coding Starter Pack: 3D Multiplayer](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2Fmajidmanzarpour%2Fvibe-coding-starter-pack-3d-multiplayer%2F?w=160)](https://github.com/majidmanzarpour/vibe-coding-starter-pack-3d-multiplayer/) | [Vibe Coding Starter Pack: 3D Multiplayer](https://github.com/majidmanzarpour/vibe-coding-starter-pack-3d-multiplayer/) | Three.js + SpacetimeDB starter kit with rules files written for AI coding tools — multiplayer from the first prompt. |
 | [![Multiplayer Agent](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmultiplayeragent.com?w=160)](https://multiplayeragent.com) | [Multiplayer Agent](https://multiplayeragent.com) | Hosted multiplayer backend with an MCP server for AI-built games — multiplayer with no server code to write. |
+| [![PurrNet](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpurrnet.dev%2F?w=160)](https://purrnet.dev/) | [PurrNet](https://purrnet.dev/) | Free, open-source (MIT) multiplayer networking for Unity that feels like Unity, not netcode — RPCs, spawning, relay and voice included, no seat fees or revenue share. |
+| [![PurrNet Cheetah](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpurrnet.dev%2Ffree%2Fcheetah?w=160)](https://purrnet.dev/free/cheetah) | [PurrNet Cheetah](https://purrnet.dev/free/cheetah) | PurrNet's deterministic netcode: write single-player gameplay code and Cheetah runs it as a synced match with prediction and rollback built in. Unity, Godot, Unreal, Three.js, Phaser and more. |
+| [![SpacetimeDB](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fspacetimedb.com?w=160)](https://spacetimedb.com) | [SpacetimeDB](https://spacetimedb.com) | A database that doubles as your game server — state and server logic live in one place, so multiplayer games skip the separate backend entirely. |
 
 ### MCP Servers & Agent Tools
 
@@ -210,6 +214,8 @@ The tooling behind the games: MCP servers, asset generators, multiplayer backend
 | [![Claude Code Game Studios](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2FDonchitos%2FClaude-Code-Game-Studios?w=160)](https://github.com/Donchitos/Claude-Code-Game-Studios) | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Claude Code setup that simulates a full game studio with dozens of specialized agents and workflow skills. |
 | [![Ritmo](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2Ftypeonce-dev%2Fritmo?w=160)](https://github.com/typeonce-dev/ritmo) | [Ritmo](https://github.com/typeonce-dev/ritmo) | Open-source, type-safe ECS runtime for TypeScript games built for coding agents, with an agent skill, headless devtools and errors that name the fix. |
 | [![viber3d](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2Finstructa%2Fviber3d?w=160)](https://github.com/instructa/viber3d) | [viber3d](https://github.com/instructa/viber3d) | A modern starter kit for 3D browser games powered by React Three Fiber and Three.js, with Cursor AI rules built in. |
+| [![Spawn](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fspawn.co?w=160)](https://spawn.co) | [Spawn](https://spawn.co) | Make and play multiplayer games by talking to Savi, its AI game designer — or bring your own coding agent. Hosting, servers and player accounts included; free to build and play. |
+| [![Clay Engine](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fclayengine.com%2F?w=160)](https://clayengine.com/) | [Clay Engine](https://clayengine.com/) | Native 2D/3D game engine built for coding agents — no visual editor, TypeScript under the hood, free with no royalties. Bring your own Claude Code, ChatGPT or Antigravity plan; ships native apps, not just browser games. |
 
 ---
 
