@@ -235,6 +235,7 @@ Other lists, indexes, and roundups tracking the vibe-coding scene.
 | [![Vibe Jam winners archive](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fzadely.com%2Fvibe-jam-winners%2F?w=160)](https://zadely.com/vibe-jam-winners/) | [Vibe Jam winners archive](https://zadely.com/vibe-jam-winners/) | Every Vibe Jam winner in one place — the jam that keeps producing the scene's best games. |
 | [![Catcopter — 14 Best AI-Made Games](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.catcopter.com%2Fblog%2Fai-made-games?w=160)](https://www.catcopter.com/blog/ai-made-games) | [Catcopter — 14 Best AI-Made Games](https://www.catcopter.com/blog/ai-made-games) | An editorial pick of the 14 best AI-made games, with the reasoning for each. |
 | [![Vault XP](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgames.stashhut.com%2F?w=160)](https://games.stashhut.com/) | [Vault XP](https://games.stashhut.com/) | A free games vault — a browsable collection of free games to play in the browser. |
+| [![The Conductor](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fdisneyland.kyleg.net%2F?w=160)](https://disneyland.kyleg.net/) | [The Conductor](https://disneyland.kyleg.net/) | Unofficial Disneyland wait-time visualizer: live ride waits as 3D columns on a map — taller column, longer wait. Data from Parky and ThemeParks.wiki. |
 
 ---
 
